@@ -1,6 +1,10 @@
 import React, { useState } from 'react';
 import { ExternalLink, Filter, Calendar, Users, Award } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import KhIqmatouImage from '../assets/shifa.jpg';
+import SmkImage from '../assets/smk.jpg';
+import PriveeImage from '../assets/privee.jpg';
+import WellyImage from '../assets/welly.jpg';
 
 const Portfolio: React.FC = () => {
   const [activeFilter, setActiveFilter] = useState('all');
@@ -8,101 +12,70 @@ const Portfolio: React.FC = () => {
   const projects = [
     {
       id: 1,
-      title: "Site E-commerce Boutique Mode",
+      title: "Site web Cabinet Médical",
       category: "website",
-      image: "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=600",
-      description: "Site e-commerce complet avec système de paiement intégré et gestion des stocks",
-      client: "Boutique Élégance",
-      date: "2024",
-      technologies: ["React", "Node.js", "Stripe", "MongoDB"],
-      results: "+150% de ventes en ligne"
+      image: KhIqmatouImage,
+      description: "Site web complet avec système de prise de rendez-vous en ligne",
+      client: "Cabinet Dr. Ndao",
+      date: "2025",
+      technologies: ["React", "Tailwind CSS"],
+      results: "+100% prise de rendez-vous en ligne"
     },
     {
       id: 2,
-      title: "Application de Gestion Restaurant",
+      title: "Plateforme de gestion de paiements",
       category: "software",
-      image: "https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=600",
-      description: "Logiciel de gestion des commandes, stocks et planning du personnel",
-      client: "Restaurant Le Gourmet",
-      date: "2024",
-      technologies: ["Vue.js", "Laravel", "MySQL", "PWA"],
+      image: PriveeImage,
+      description: "Logiciel de gestion des paiements mensuel et annuel pour les ecoles privées",
+      client: "Yaye Bineta",
+      date: "2025",
+      technologies:  ["React", "Django", "PostgreSQL"],
       results: "-30% de temps de gestion"
     },
-    {
-      id: 3,
-      title: "Identité Visuelle Startup Tech",
-      category: "design",
-      image: "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=600",
-      description: "Logo, charte graphique complète et supports de communication",
-      client: "TechStart Innovation",
-      date: "2023",
-      technologies: ["Adobe Creative Suite", "Figma", "Branding"],
-      results: "+200% de reconnaissance de marque"
-    },
+    // {
+    //   id: 3,
+    //   title: "Identité Visuelle Startup Tech",
+    //   category: "design",
+    //   image: "https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=600",
+    //   description: "Logo, charte graphique complète et supports de communication",
+    //   client: "TechStart Innovation",
+    //   date: "2023",
+    //   technologies: ["Adobe Creative Suite", "Figma", "Branding"],
+    //   results: "+200% de reconnaissance de marque"
+    // },
     {
       id: 4,
-      title: "Site Vitrine Cabinet Médical",
+      title: "Site E-commerce du Boutique Smk",
       category: "website",
-      image: "https://images.pexels.com/photos/40568/medical-appointment-doctor-healthcare-40568.jpeg?auto=compress&cs=tinysrgb&w=600",
-      description: "Site professionnel avec prise de rendez-vous en ligne et espace patient",
-      client: "Cabinet Dr. Martin",
-      date: "2023",
-      technologies: ["WordPress", "PHP", "Calendly API", "SEO"],
-      results: "+80% de nouveaux patients"
+      image: SmkImage,
+      description: "Site e-commerce complet avec intégration d'api whatshapp et gestion des stocks",
+      client: "Sokhna Mai Kabir",
+      date: "2025",
+      technologies: ["React", "Django", "PostgreSQL"],
+      results: "+80% de nouveaux ventes en ligne"
     },
-    {
-      id: 5,
-      title: "CRM Entreprise BTP",
-      category: "software",
-      image: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=600",
-      description: "Système de gestion clientèle avec suivi des chantiers et facturation",
-      client: "BTP Constructions",
-      date: "2023",
-      technologies: ["Angular", "Django", "PostgreSQL", "API REST"],
-      results: "+40% d'efficacité commerciale"
-    },
+    
     {
       id: 6,
       title: "Campagne Marketing Digital",
       category: "marketing",
       image: "https://images.pexels.com/photos/267389/pexels-photo-267389.jpeg?auto=compress&cs=tinysrgb&w=600",
       description: "Stratégie complète SEO/SEA avec création de contenu et gestion réseaux sociaux",
-      client: "Fitness Plus",
-      date: "2024",
+      client: "Fatima Collection",
+      date: "2025",
       technologies: ["Google Ads", "Facebook Ads", "Analytics", "Content Marketing"],
       results: "+300% de leads qualifiés"
     },
-    {
-      id: 7,
-      title: "Dashboard Analytics E-commerce",
-      category: "software",
-      image: "https://images.pexels.com/photos/590022/pexels-photo-590022.jpeg?auto=compress&cs=tinysrgb&w=600",
-      description: "Tableau de bord interactif pour le suivi des performances e-commerce",
-      client: "MultiShop Online",
-      date: "2024",
-      technologies: ["D3.js", "Python", "FastAPI", "Chart.js"],
-      results: "+60% d'optimisation des ventes"
-    },
-    {
-      id: 8,
-      title: "Refonte Site Corporate",
-      category: "website",
-      image: "https://images.pexels.com/photos/3184360/pexels-photo-3184360.jpeg?auto=compress&cs=tinysrgb&w=600",
-      description: "Refonte complète du site corporate avec optimisation UX/UI",
-      client: "Groupe Industriel ABC",
-      date: "2023",
-      technologies: ["Next.js", "Tailwind CSS", "Headless CMS", "Vercel"],
-      results: "+120% de temps de session"
-    },
+    
     {
       id: 9,
       title: "Branding Complet Restaurant",
       category: "design",
-      image: "https://images.pexels.com/photos/1267320/pexels-photo-1267320.jpeg?auto=compress&cs=tinysrgb&w=600",
-      description: "Identité visuelle complète : logo, menu, signalétique et packaging",
-      client: "Bistrot du Coin",
-      date: "2023",
-      technologies: ["Illustrator", "InDesign", "Photoshop", "Print Design"],
+      image: WellyImage,
+      description: "Identité visuelle complète : logo, Affiches et supports de communication",
+      client: "Welly Restaurant",
+      date: "2025",
+      technologies: ["Illustrator", "Photoshop"],
       results: "+50% de fréquentation"
     }
   ];
@@ -120,9 +93,9 @@ const Portfolio: React.FC = () => {
     : projects.filter(project => project.category === activeFilter);
 
   const stats = [
-    { icon: <Award className="w-8 h-8" />, number: "50+", label: "Projets réalisés" },
-    { icon: <Users className="w-8 h-8" />, number: "30+", label: "Clients satisfaits" },
-    { icon: <Calendar className="w-8 h-8" />, number: "5", label: "Années d'expérience" }
+    { icon: <Award className="w-8 h-8" />, number: "5+", label: "Projets réalisés" },
+    { icon: <Users className="w-8 h-8" />, number: "5+", label: "Clients satisfaits" },
+    { icon: <Calendar className="w-8 h-8" />, number: "3", label: "Mois d'expérience" }
   ];
 
   return (

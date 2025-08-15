@@ -18,7 +18,7 @@ const Header: React.FC = () => {
   const navItems = [
     { path: '/', label: 'Accueil' },
     { path: '/services', label: 'Services' },
-    { path: '/portfolio', label: 'Portfolio' },
+    { path: '/portfolio', label: 'Réalisations' },
     { path: '/about', label: 'À propos' },
     { path: '/contact', label: 'Contact' }
   ];

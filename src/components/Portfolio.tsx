@@ -7,10 +7,10 @@ const Portfolio: React.FC = () => {
   const projects = [
     {
       id: 1,
-      title: "Site E-commerce Boutique Mode",
+      title: "Site web Cabinet Médical",
       category: "website",
-      image: "https://images.pexels.com/photos/230544/pexels-photo-230544.jpeg?auto=compress&cs=tinysrgb&w=600",
-      description: "Site e-commerce complet avec système de paiement intégré"
+      image: "../assets/khiqmatoulshifa.JPG",
+      description: "Site web complet avec système de prise de rendez-vous en ligne"
     },
     {
       id: 2,
