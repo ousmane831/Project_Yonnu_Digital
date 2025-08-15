@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Facebook, Twitter, Linkedin, Instagram, ArrowUp } from 'lucide-react';
+import logo from '../assets/logo1.png'; 
 
 const Footer: React.FC = () => {
   const scrollToTop = () => {
@@ -30,16 +31,18 @@ const Footer: React.FC = () => {
           {/* Logo et description */}
           <div className="md:col-span-2">
             <Link to="/" className="inline-block">
-              <h3 className="text-3xl font-bold text-white mb-4 hover:text-[#00A859] transition-colors duration-300">
-                Yonnu Digital
-              </h3>
+              <img
+              src={logo}
+              alt="Yonnu Digital"
+              className="w-20 h-30 mr-2 transition-transform duration-500 group-hover:scale-110"
+              />
             </Link>
             <p className="text-lg text-[#00A859] mb-4 font-medium">
               "Votre chemin vers le succès numérique"
             </p>
             <p className="text-gray-400 leading-relaxed mb-6">
               Nous transformons les défis numériques en opportunités de croissance. 
-              Avec plus de 5 années d'expérience, nous accompagnons les PME 
+              Avec plus de 3 mois d'expérience, nous accompagnons les PME 
               dans leur révolution digitale.
             </p>
             
@@ -94,7 +97,7 @@ const Footer: React.FC = () => {
         <div className="border-t border-gray-700 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-gray-400 mb-4 md:mb-0">
-              © 2024 Yonnu Digital. Tous droits réservés.
+              © 2025 Yonnu Digital. Tous droits réservés.
             </div>
             
             <div className="flex items-center space-x-6">
