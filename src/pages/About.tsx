@@ -48,8 +48,8 @@ const About: React.FC = () => {
 
 
   const stats = [
-    { icon: <Award className="w-8 h-8" />, number: "50+", label: "Projets réalisés", color: "text-[#00A859]" },
-    { icon: <Users className="w-8 h-8" />, number: "30+", label: "Clients satisfaits", color: "text-[#1D4E89]" },
+    { icon: <Award className="w-8 h-8" />, number: "5+", label: "Projets réalisés", color: "text-[#00A859]" },
+    { icon: <Users className="w-8 h-8" />, number: "5+", label: "Clients satisfaits", color: "text-[#1D4E89]" },
     { icon: <Clock className="w-8 h-8" />, number: "3", label: "Mois d'expérience", color: "text-[#006241]" },
     { icon: <Target className="w-8 h-8" />, number: "98%", label: "Taux de satisfaction", color: "text-[#00A859]" }
   ];
@@ -105,7 +105,7 @@ const About: React.FC = () => {
                 accès aux meilleures solutions digitales pour prospérer.
               </p>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                Depuis nos débuts, nous avons accompagné plus de 30 entreprises 
+                Depuis nos débuts, nous avons accompagné plus de 5 entreprises 
                 dans leur transformation numérique, en mettant toujours l'humain 
                 au cœur de nos préoccupations.
               </p>
@@ -221,8 +221,8 @@ const About: React.FC = () => {
       </section>
 
       {/* Notre Équipe */}
-      <section className="py-20 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="py-20 bg-gray-50 ">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 ">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-[#1D4E89] mb-6">
               Notre Équipe
@@ -232,8 +232,10 @@ const About: React.FC = () => {
               avec créativité et expertise technique.
             </p>
           </div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+          
+          {/* nombre de card pour les membres de l'équipe */}
+          {/* <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 justify-items-center"> */}
+          <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 justify-items-center">
             {team.map((member, index) => (
               <div 
                 key={index}

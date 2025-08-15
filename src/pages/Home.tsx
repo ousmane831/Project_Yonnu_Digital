@@ -23,19 +23,19 @@ const Home: React.FC = () => {
 
   const testimonials = [
     {
-      name: "Marie Diouf",
-      company: "Restaurant Le Gourmet",
-      text: "Yonnu Digital a transformé notre présence en ligne. Leur site web nous a apporté 40% de clients supplémentaires en 6 mois.",
+      name: "Docteur Ndiaye",
+      company: "Cabinet Médical",
+      text: "Yonnu Digital a transformé notre présence en ligne. Leur site web nous a apporté 20% de clients supplémentaires en 2 mois.",
       rating: 5
     },
     {
-      name: "Lampe Niang",
-      company: "Garage automobile",
+      name: "Welly",
+      company: "Restaurant Welly",
       text: "Service exceptionnel ! L'équipe nous a accompagnés avec professionnalisme. Nos réservations en ligne ont explosé.",
       rating: 5
     },
     {
-      name: "Sopha prestige",
+      name: "Sofa prestige",
       company: "Boutique Élégance",
       text: "Leur expertise en e-commerce nous a permis de doubler nos ventes en ligne. Une équipe réactive et compétente.",
       rating: 5
@@ -45,70 +45,77 @@ const Home: React.FC = () => {
   const stats = [
     {
       icon: <Trophy className="w-8 h-8 text-[#00A859]" />,
-      number: "+50",
+      number: "+5",
       label: "Projets réalisés"
     },
     {
       icon: <Users className="w-8 h-8 text-[#00A859]" />,
-      number: "+30",
+      number: "+5",
       label: "Clients satisfaits"
     },
     {
       icon: <Clock className="w-8 h-8 text-[#00A859]" />,
-      number: "5",
-      label: "Années d'expérience"
+      number: "3",
+      label: "Mois d'expérience"
     }
   ];
 
   return (
     <div>
-      {/* Section Hero */}
-      <section className="relative overflow-hidden py-20">
-  {/* Arrière-plan animé */}
-  <div className="absolute inset-0 z-0">
-    <div className="w-full h-full bg-gradient-to-r from-[#e6f4f1] via-[#f0f7ff] to-[#e6f4f1] animate-gradientMove"></div>
-  </div>
-
-  {/* Contenu */}
-  <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-    <h1 className="text-4xl lg:text-6xl font-bold text-[#1D4E89] mb-6 leading-tight">
-      Votre chemin vers le
-      <span className="text-[#006241] block">succès numérique</span>
-    </h1>
-    
-    <p className="text-xl text-[#1E1E1E] mb-8 leading-relaxed">
-      Transformez votre entreprise avec nos solutions digitales sur mesure. 
-      De la création de sites web au marketing digital, nous accompagnons 
-      les PME dans leur révolution numérique.
-    </p>
-    
-    {/* Boutons centrés */}
-    <div className="flex flex-col sm:flex-row gap-4 justify-center">
-      <Link
-        to="/contact"
-        className="bg-[#1D4E89] text-white px-8 py-4 rounded-lg hover:bg-[#006241] transition-all duration-300 flex items-center gap-2 justify-center font-medium text-lg transform hover:scale-105 shadow-lg hover:shadow-xl"
-      >
-        <ArrowRight size={20} />
-        Contactez-nous
-      </Link>
-      
-      <button className="bg-[#00A859] text-white px-8 py-4 rounded-lg hover:bg-[#006241] transition-all duration-300 flex items-center gap-2 justify-center font-medium text-lg transform hover:scale-105 shadow-lg hover:shadow-xl">
-        <MessageCircle size={20} />
-        WhatsApp
-      </button>
-    </div>
-    
-    {/* Statistiques centrées */}
-    <div className="grid grid-cols-3 gap-8 mt-12 pt-8 border-t border-gray-200 max-w-2xl mx-auto">
-      {stats.map((stat, index) => (
-        <div key={index} className="text-center">
-          <div className="text-3xl font-bold text-[#1D4E89] mb-2">{stat.number}</div>
-          <div className="text-sm text-gray-600">{stat.label}</div>
+        {/* Section Hero */}
+        <section className="relative overflow-hidden py-20">
+        {/* Arrière-plan animé */}
+        <div className="absolute inset-0 z-0">
+          <div className="w-full h-full bg-gradient-to-r from-[#e6f4f1] via-[#f0f7ff] to-[#e6f4f1] animate-gradientMove"></div>
         </div>
-      ))}
-    </div>
-  </div>
-</section>
+
+        {/* Contenu */}
+        <div className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h1 className="text-4xl lg:text-6xl font-bold text-[#1D4E89] mb-6 leading-tight">
+            Votre chemin vers le
+            <span className="text-[#006241] block">succès numérique</span>
+          </h1>
+          
+          <p className="text-xl text-[#1E1E1E] mb-8 leading-relaxed">
+            Transformez votre entreprise avec nos solutions digitales sur mesure. 
+            De la création de sites web au marketing digital, nous accompagnons 
+            les PME dans leur révolution numérique.
+          </p>
+          
+          {/* Boutons centrés */}
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Link
+              to="/contact"
+              className="bg-[#1D4E89] text-white px-8 py-4 rounded-lg hover:bg-[#006241] transition-all duration-300 flex items-center gap-2 justify-center font-medium text-lg transform hover:scale-105 shadow-lg hover:shadow-xl"
+            >
+              <ArrowRight size={20} />
+              Contactez-nous
+            </Link>
+            
+            <button className="bg-[#00A859] text-white px-8 py-4 rounded-lg hover:bg-[#006241] transition-all duration-300 flex items-center gap-2 justify-center font-medium text-lg transform hover:scale-105 shadow-lg hover:shadow-xl">
+              <a 
+                href={`https://wa.me/221784667455?text=Bonjour ! Je souhaiterais discuter de mon projet digital avec Yonnu Digital.`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center space-x-2"
+              >
+                <MessageCircle size={20} />
+                <span>WhatsApp</span>
+              </a>
+            </button>
+          </div>
+          
+          {/* Statistiques centrées */}
+          <div className="grid grid-cols-3 gap-8 mt-12 pt-8 border-t border-gray-200 max-w-2xl mx-auto">
+            {stats.map((stat, index) => (
+              <div key={index} className="text-center">
+                <div className="text-3xl font-bold text-[#1D4E89] mb-2">{stat.number}</div>
+                <div className="text-sm text-gray-600">{stat.label}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
 
       {/* Section À propos */}

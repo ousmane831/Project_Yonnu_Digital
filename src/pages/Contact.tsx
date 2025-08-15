@@ -21,9 +21,9 @@ const Contact: React.FC = () => {
   const handleSubmit = (e: React.FormEvent) => {
   e.preventDefault();
 
-  const phoneNumber = "+221784667455"; // Ton numéro WhatsApp
+  const phoneNumber = "+221784667455";
   const message = `
-Bonjour ! 
+Bonjour ! Je souhaiterais discuter de mon projet digital avec Yonnu Digital.
 Nom : ${formData.name}
 Email : ${formData.email}
 Entreprise : ${formData.company}
@@ -172,7 +172,7 @@ Message : ${formData.message}
                       }
                     } else if (method.title === "WhatsApp") {
                       const phone = info.replace(/\D/g, '');
-                      window.open(`https://wa.me/${phone}`, '_blank');
+                      window.open(`https://wa.me/${phone}?text=${encodeURIComponent("Bonjour ! Je souhaiterais discuter de mon projet digital avec Yonnu Digital.")}`, '_blank');
                     }
                   }}
                 >

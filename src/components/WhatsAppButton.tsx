@@ -2,7 +2,7 @@ import React from 'react';
 import { MessageCircle } from 'lucide-react';
 
 const WhatsAppButton: React.FC = () => {
-  const whatsappNumber = "+33123456789"; // Remplacer par le vrai numéro
+  const whatsappNumber = "+221784667455"; 
   const message = "Bonjour ! Je souhaiterais discuter de mon projet digital avec Yonnu Digital.";
   
   const handleWhatsAppClick = () => {
