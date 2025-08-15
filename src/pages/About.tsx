@@ -1,6 +1,10 @@
 import React from 'react';
 import { Target, Users, Award, Clock, Heart, Zap, Shield, Lightbulb, CheckCircle, ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import ousmaneImg from '../assets/ousmane.jpg';
+import assaneImg from '../assets/assane.jpg';
+import equipeImg from '../assets/yonnu_digital.png';
+
 
 const About: React.FC = () => {
   const values = [
@@ -27,61 +31,37 @@ const About: React.FC = () => {
   ];
 
   const team = [
-    {
-      name: "Alexandre Martin",
-      role: "Fondateur & Directeur Technique",
-      image: "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400",
-      description: "Expert en développement web avec 8 ans d'expérience dans la transformation digitale des PME."
-    },
-    {
-      name: "Sophie Dubois",
-      role: "Directrice Marketing Digital",
-      image: "https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg?auto=compress&cs=tinysrgb&w=400",
-      description: "Spécialiste en stratégies digitales et growth hacking, passionnée par l'acquisition client."
-    },
-    {
-      name: "Thomas Laurent",
-      role: "Lead Developer",
-      image: "https://images.pexels.com/photos/3785077/pexels-photo-3785077.jpeg?auto=compress&cs=tinysrgb&w=400",
-      description: "Développeur full-stack expert en technologies modernes et architectures scalables."
-    },
-    {
-      name: "Marie Rousseau",
-      role: "Designer UX/UI",
-      image: "https://images.pexels.com/photos/3756681/pexels-photo-3756681.jpeg?auto=compress&cs=tinysrgb&w=400",
-      description: "Créatrice d'expériences utilisateur exceptionnelles et d'interfaces intuitives."
-    }
-  ];
+  {
+    name: "Assane Ndong Fall",
+    role: "Fondateur & Data analyst",
+    image: assaneImg,
+    description: "Passionné par la donnée, le développement web et mobile, j’accompagne les entreprises dans la création de solutions performantes, modernes et orientées résultats."
+  },
+  {
+    name: "Ousmane Diouf",
+    role: "Fondateur & Développeur Full Stack",
+    image: ousmaneImg,
+    description: "Passionné par le développement web et mobile, je crée des solutions performantes et modernes."
+  },
+  
+];
+
 
   const stats = [
     { icon: <Award className="w-8 h-8" />, number: "50+", label: "Projets réalisés", color: "text-[#00A859]" },
     { icon: <Users className="w-8 h-8" />, number: "30+", label: "Clients satisfaits", color: "text-[#1D4E89]" },
-    { icon: <Clock className="w-8 h-8" />, number: "5", label: "Années d'expérience", color: "text-[#006241]" },
+    { icon: <Clock className="w-8 h-8" />, number: "3", label: "Mois d'expérience", color: "text-[#006241]" },
     { icon: <Target className="w-8 h-8" />, number: "98%", label: "Taux de satisfaction", color: "text-[#00A859]" }
   ];
 
   const milestones = [
-    {
-      year: "2019",
-      title: "Création de Yonnu Digital",
-      description: "Lancement de l'entreprise avec une vision claire : démocratiser le digital pour les PME."
-    },
-    {
-      year: "2020",
-      title: "Premiers grands succès",
-      description: "Réalisation de 15 projets majeurs et constitution d'une équipe d'experts."
-    },
-    {
-      year: "2022",
-      title: "Expansion des services",
-      description: "Ajout du marketing digital et de l'analyse de données à notre offre."
-    },
-    {
-      year: "2024",
-      title: "50+ projets réalisés",
-      description: "Franchissement du cap des 50 projets avec un taux de satisfaction de 98%."
-    }
-  ];
+  {
+    year: "2025",
+    title: "Création de Yonnu Digital",
+    description: "Lancement de l'entreprise avec une vision claire : démocratiser le digital pour les PME."
+  }
+];
+
 
   const advantages = [
     "Équipe d'experts passionnés et expérimentés",
@@ -120,7 +100,7 @@ const About: React.FC = () => {
                 Notre Histoire
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Fondée en 2019, Yonnu Digital est née d'une conviction forte : 
+                Fondée en 2025, Yonnu Digital est née d'une conviction forte : 
                 toutes les entreprises, quelle que soit leur taille, méritent d'avoir 
                 accès aux meilleures solutions digitales pour prospérer.
               </p>
@@ -148,16 +128,17 @@ const About: React.FC = () => {
             </div>
             
             <div className="relative">
-              <img 
-                src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800" 
-                alt="Équipe Yonnu Digital" 
-                className="w-full h-96 object-cover rounded-2xl shadow-2xl"
-              />
-              <div className="absolute -bottom-6 -left-6 bg-[#00A859] text-white p-6 rounded-xl shadow-xl">
-                <div className="text-2xl font-bold">5 ans</div>
-                <div className="text-sm opacity-90">d'expertise</div>
-              </div>
+            <img 
+              src={equipeImg} 
+              alt="Équipe Yonnu Digital" 
+              className="w-full h-96 object-cover rounded-2xl shadow-2xl"
+            />
+            <div className="absolute -bottom-6 -left-6 bg-[#00A859] text-white p-6 rounded-xl shadow-xl">
+              <div className="text-2xl font-bold">3 mois</div>
+              <div className="text-sm opacity-90">d'expertise</div>
             </div>
+          </div>
+
           </div>
         </div>
       </section>

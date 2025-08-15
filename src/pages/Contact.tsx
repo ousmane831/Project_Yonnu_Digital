@@ -19,19 +19,33 @@ const Contact: React.FC = () => {
   };
 
   const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    // Logique d'envoi du formulaire
-    console.log('Form submitted:', formData);
-    alert('Message envoyé ! Nous vous recontacterons rapidement.');
-    setFormData({ 
-      name: '', 
-      email: '', 
-      company: '', 
-      phone: '', 
-      service: '',
-      message: '' 
-    });
-  };
+  e.preventDefault();
+
+  const phoneNumber = "+221784667455"; // Ton numéro WhatsApp
+  const message = `
+Bonjour ! 
+Nom : ${formData.name}
+Email : ${formData.email}
+Entreprise : ${formData.company}
+Téléphone : ${formData.phone}
+Service : ${formData.service}
+Message : ${formData.message}
+  `;
+
+  const whatsappURL = `https://wa.me/${phoneNumber.replace(/\D/g, '')}?text=${encodeURIComponent(message)}`;
+  window.open(whatsappURL, "_blank");
+
+  // Réinitialiser le formulaire
+  setFormData({ 
+    name: '', 
+    email: '', 
+    company: '', 
+    phone: '', 
+    service: '', 
+    message: '' 
+  });
+};
+
 
   const services = [
     'Création de site web',
@@ -123,8 +137,11 @@ const Contact: React.FC = () => {
       <section className="py-12 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-3 gap-8">
-            {contactMethods.map((method, index) => (
-              <div key={index} className="text-center p-6 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-lg transition-all duration-300">
+          {contactMethods.map((method, index) => (
+              <div
+                key={index}
+                className="text-center p-6 bg-gray-50 rounded-2xl hover:bg-white hover:shadow-lg transition-all duration-300"
+              >
                 <div className="flex justify-center mb-4">
                   <div className="p-3 bg-[#1D4E89] text-white rounded-lg">
                     {method.icon}
@@ -133,11 +150,38 @@ const Contact: React.FC = () => {
                 <h3 className="text-xl font-bold text-[#1D4E89] mb-2">{method.title}</h3>
                 <div className="text-lg font-medium text-gray-800 mb-1">{method.info}</div>
                 <div className="text-sm text-gray-600 mb-4">{method.description}</div>
-                <button className="text-[#00A859] font-medium hover:text-[#006241] transition-colors duration-300">
+                <button
+                  className="text-[#00A859] font-medium hover:text-[#006241] transition-colors duration-300"
+                  onClick={() => {
+                    const info = method.info.replace(/\s+/g, '');
+                    if (method.title === "Téléphone") {
+                      const telURL = `tel:${info}`;
+                      // Vérifie si tel est supporté
+                      if (/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)) {
+                        window.location.href = telURL;
+                      } else {
+                        alert(`Veuillez appeler ce numéro : ${info}`);
+                      }
+                    } else if (method.title === "Email") {
+                      const mailURL = `mailto:${method.info}`;
+                      // Essaye d'ouvrir le mailto
+                      try {
+                        window.location.href = mailURL;
+                      } catch {
+                        alert(`Veuillez envoyer un email à : ${method.info}`);
+                      }
+                    } else if (method.title === "WhatsApp") {
+                      const phone = info.replace(/\D/g, '');
+                      window.open(`https://wa.me/${phone}`, '_blank');
+                    }
+                  }}
+                >
                   {method.action} →
                 </button>
               </div>
             ))}
+
+
           </div>
         </div>
       </section>
