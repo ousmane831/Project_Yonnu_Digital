@@ -23,19 +23,19 @@ const Home: React.FC = () => {
 
   const testimonials = [
     {
-      name: "Marie Dubois",
+      name: "Marie Diouf",
       company: "Restaurant Le Gourmet",
       text: "Yonnu Digital a transformé notre présence en ligne. Leur site web nous a apporté 40% de clients supplémentaires en 6 mois.",
       rating: 5
     },
     {
-      name: "Jean-Pierre Martin",
-      company: "Garage Martin & Fils",
+      name: "Lampe Niang",
+      company: "Garage automobile",
       text: "Service exceptionnel ! L'équipe nous a accompagnés avec professionnalisme. Nos réservations en ligne ont explosé.",
       rating: 5
     },
     {
-      name: "Sophie Laurent",
+      name: "Sopha prestige",
       company: "Boutique Élégance",
       text: "Leur expertise en e-commerce nous a permis de doubler nos ventes en ligne. Une équipe réactive et compétente.",
       rating: 5

@@ -56,13 +56,15 @@ const Header: React.FC = () => {
 
           {/* CTA Button Desktop */}
           <div className="hidden md:flex">
-            <Link
-              to="/contact"
+            <a
+              href="https://wa.me/221784667455?text=Bonjour,%20je%20souhaite%20demander%20un%20devis"
+              target="_blank"
+              rel="noopener noreferrer"
               className="bg-[#1D4E89] text-white px-6 py-2 rounded-lg font-medium flex items-center gap-2 transform transition-all duration-300 hover:scale-110 hover:bg-[#006241] hover:shadow-lg"
             >
               <Phone size={18} />
               Demandez un devis
-            </Link>
+            </a>
           </div>
 
           {/* Menu Burger Mobile */}
@@ -93,14 +95,15 @@ const Header: React.FC = () => {
                   {item.label}
                 </Link>
               ))}
-              <Link
-                to="/contact"
-                className="bg-[#1D4E89] text-white px-6 py-2 rounded-lg font-medium flex items-center gap-2 w-fit transform transition-all duration-300 hover:scale-110 hover:bg-[#006241] hover:shadow-lg"
-                onClick={toggleMenu}
-              >
-                <Phone size={18} />
-                Demandez un devis
-              </Link>
+              <a
+              href="https://wa.me/221784667455?text=Bonjour,%20je%20souhaite%20demander%20un%20devis"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="bg-[#1D4E89] text-white px-6 py-2 rounded-lg font-medium flex items-center gap-2 transform transition-all duration-300 hover:scale-110 hover:bg-[#006241] hover:shadow-lg"
+            >
+              <Phone size={18} />
+              Demandez un devis
+            </a>
             </nav>
           </div>
         )}
